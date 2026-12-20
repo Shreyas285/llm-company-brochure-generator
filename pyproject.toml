@@ -1,7 +1,7 @@
 [project]
 name = "llm-company-brochure-generator"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "An LLM-powered company brochure generator using web scraping, structured link selection and streaming Markdown generation."
 readme = "README.md"
 authors = [
     { name = "Shreyas285", email = "shreyasamin39@gmail.com" }
